@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-13T22:06:17.311059",
-  "count": 830,
+  "updated": "2026-12-15T02:03:36.092355",
+  "count": 820,
   "jobs": [
+    {
+      "id": "371944139fc3",
+      "src": "linkedin",
+      "t": "Data Strategy & Control Lead",
+      "co": "Riyad Bank",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.63,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/data-strategy-control-lead-at-riyad-bank-4499970906"
+    },
     {
       "id": "037617027d81",
       "src": "linkedin",
@@ -16,7 +33,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cloud-security-engineering-lead-at-kaust-king-abdullah-university-of-science-and-technology-4498940986"
     },
     {
@@ -33,7 +50,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/research-user-computing-lead-at-kaust-king-abdullah-university-of-science-and-technology-4501770362"
     },
     {
@@ -50,7 +67,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-risk-management-50012601ja-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4415628034"
     },
     {
@@ -67,7 +84,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-development-financial-planning-and-analysis-cors-245-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4380409200"
     },
     {
@@ -84,7 +101,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-project-management-mas-6132340-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4491836279"
     },
     {
@@ -101,7 +118,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-design-elite-sports-complex-req1838-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4495606471"
     },
     {
@@ -118,7 +135,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-construction-management-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4473219641"
     },
     {
@@ -135,7 +152,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/executive-director-utilities-re1-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4494309484"
     },
     {
@@ -152,7 +169,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-procurement-construction-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4488672427"
     },
     {
@@ -169,25 +186,8 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-design-velodrome-req735-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4494332139"
-    },
-    {
-      "id": "1c752aa801ac",
-      "src": "linkedin",
-      "t": "Project Director - CCGT (Rumah)",
-      "co": "Acwa",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Operations & Execution",
-      "tg": [],
-      "sg": [],
-      "sn": "executive",
-      "sc": 0.63,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/project-director-ccgt-rumah-at-acwa-4496435354"
     },
     {
       "id": "5bcce8782900",
@@ -203,8 +203,25 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/director-of-business-development-at-acwa-4489730277"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/director-of-business-development-at-acwa-4499966921"
+    },
+    {
+      "id": "1c752aa801ac",
+      "src": "linkedin",
+      "t": "Project Director - CCGT (Rumah)",
+      "co": "Acwa",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Operations & Execution",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.63,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/project-director-ccgt-rumah-at-acwa-4496435354"
     },
     {
       "id": "9f65fedc6cbe",
@@ -220,7 +237,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-talent-acquisition-at-acwa-4494274808"
     },
     {
@@ -237,7 +254,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hse-lead-at-acwa-4492361386"
     },
     {
@@ -254,8 +271,42 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-full-stack-developer-at-emdad-by-elm-4494497491"
+    },
+    {
+      "id": "82221a074586",
+      "src": "linkedin",
+      "t": "VP, Risk Management",
+      "co": "HUMAIN",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Finance & Investment",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.63,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/vp-risk-management-at-humain-4500971111"
+    },
+    {
+      "id": "1098446db108",
+      "src": "linkedin",
+      "t": "VP, Governance",
+      "co": "HUMAIN",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.63,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/vp-governance-at-humain-4500953907"
     },
     {
       "id": "e1ceb34fdf35",
@@ -271,8 +322,42 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-research-and-academic-safety-at-kaust-king-abdullah-university-of-science-and-technology-4492016424"
+    },
+    {
+      "id": "c2cc98287813",
+      "src": "linkedin",
+      "t": "Director Of Data, AI And Innovation",
+      "co": "Riyadh University of Arts جامعة الرياض للفنون",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Technology & Product",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.63,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/director-of-data-ai-and-innovation-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4499982565"
+    },
+    {
+      "id": "0eeb30be059d",
+      "src": "linkedin",
+      "t": "Private Bank – Head of Business Management KSA & Middle East Platform Alignment - VP",
+      "co": "Deutsche Bank",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.63,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/private-bank-%E2%80%93-head-of-business-management-ksa-middle-east-platform-alignment-vp-at-deutsche-bank-4502210857"
     },
     {
       "id": "0ee08424bb26",
@@ -288,7 +373,7 @@
       "sc": 0.63,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/corporate-bank-head-of-trust-securities-services-vice-president-up-to-director-at-deutsche-bank-4480115476"
     },
     {
@@ -305,25 +390,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-of-compliance-at-j-awan-capital-4493769543"
-    },
-    {
-      "id": "dea4654f8448",
-      "src": "linkedin",
-      "t": "Regulatory Reports Audit Director",
-      "co": "Zakat, Tax and Customs Authority",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Finance & Investment",
-      "tg": [],
-      "sg": [],
-      "sn": "executive",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/regulatory-reports-audit-director-at-zakat-tax-and-customs-authority-4498321033"
     },
     {
       "id": "cf12d436ab92",
@@ -339,7 +407,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/digital-hub-governance-and-planning-director-at-zakat-tax-and-customs-authority-4499912126"
     },
     {
@@ -356,7 +424,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/software-lead-engineer-at-zakat-tax-and-customs-authority-4499907285"
     },
     {
@@ -373,7 +441,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/vp-%E2%80%93-information-security-bcm-data-privacy-%E2%80%93-ksa-%09-at-first-abu-dhabi-bank-fab-4496436474"
     },
     {
@@ -390,7 +458,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/technology-innovation-mgr-at-riyad-bank-4494204559"
     },
     {
@@ -407,7 +475,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-business-data-engineering-unit-at-riyad-bank-4491323910"
     },
     {
@@ -424,7 +492,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/business-intelligence-lead-at-saudi-credit-information-company-simah-4497954676"
     },
     {
@@ -441,7 +509,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-corporate-ksa-at-bank-of-jordan-4497411360"
     },
     {
@@ -458,7 +526,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/vp-compliance-fraud-risk-at-first-abu-dhabi-bank-fab-4496426877"
     },
     {
@@ -475,7 +543,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/digital-product-design-director-at-zakat-tax-and-customs-authority-4498371768"
     },
     {
@@ -492,7 +560,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/governance-risk-compliance-director-at-confidential-semi-government-4496482307"
     },
     {
@@ -509,8 +577,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hr-strategy-business-intelligence-specialist-ii-at-confidential-government-4499385003"
+    },
+    {
+      "id": "231fff72422f",
+      "src": "linkedin",
+      "t": "Electronic Invoicing Applications Director",
+      "co": "Zakat, Tax and Customs Authority",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/electronic-invoicing-applications-director-at-zakat-tax-and-customs-authority-4499987228"
     },
     {
       "id": "231d906e687e",
@@ -526,7 +611,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/program-director-at-confidential-government-4492341745"
     },
     {
@@ -543,7 +628,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/legal-director-at-confidential-semi-government-4496472615"
     },
     {
@@ -560,7 +645,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/protocol-director-at-confidential-government-4498427835"
     },
     {
@@ -577,7 +662,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-quality-analyst-at-horizontal-digital-4495181329"
     },
     {
@@ -594,25 +679,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-ticketing-and-memberships-at-al-qadsiah-saudi-club-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-4480653754"
-    },
-    {
-      "id": "b27e08e4ae46",
-      "src": "linkedin",
-      "t": "Customer Experience and Corporate Awareness Director",
-      "co": "Zakat, Tax and Customs Authority",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "executive",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/customer-experience-and-corporate-awareness-director-at-zakat-tax-and-customs-authority-4498310360"
     },
     {
       "id": "4fb52a46e955",
@@ -628,25 +696,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/planning-follow-up-lead-specialist-at-zakat-tax-and-customs-authority-4499906307"
-    },
-    {
-      "id": "686a162dbf38",
-      "src": "linkedin",
-      "t": "Research and Studies Lead Specialist",
-      "co": "Zakat, Tax and Customs Authority",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/research-and-studies-lead-specialist-at-zakat-tax-and-customs-authority-4498735599"
     },
     {
       "id": "8cdbedaf1629",
@@ -662,7 +713,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/erp-technical-lead-at-saudi-air-navigation-services-4500817586"
     },
     {
@@ -679,8 +730,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/data-ai-platform-section-head-at-saudi-air-navigation-services-4499236902"
+    },
+    {
+      "id": "145fc30149d2",
+      "src": "linkedin",
+      "t": "Financial Investigation Lead Specialist",
+      "co": "Zakat, Tax and Customs Authority",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/financial-investigation-lead-specialist-at-zakat-tax-and-customs-authority-4495701030"
     },
     {
       "id": "c004d749c8f3",
@@ -696,7 +764,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-delivery-programs-dammam-entertainment-complex-at-saudi-entertainment-ventures-seven-4493633293"
     },
     {
@@ -713,7 +781,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/associate-director-commercial-at-saudi-entertainment-ventures-seven-4493642212"
     },
     {
@@ -730,7 +798,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-director-permitting-at-the-management-recruitment-group-mrg-4495005260"
     },
     {
@@ -747,7 +815,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/servicenow-technical-analyst-at-kaust-king-abdullah-university-of-science-and-technology-4498964063"
     },
     {
@@ -764,25 +832,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-director-asset-operations-soft-services-at-the-management-recruitment-group-mrg-4494799420"
-    },
-    {
-      "id": "6639047b910a",
-      "src": "linkedin",
-      "t": "Director Loyalty",
-      "co": "Riyadh Air | طيران الرياض",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "executive",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/director-loyalty-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4490911268"
     },
     {
       "id": "6e33e1337b1c",
@@ -798,7 +849,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/capabilities-insights-analytics-analyst-healthcare-at-mckinsey-company-4401331529"
     },
     {
@@ -815,7 +866,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-airport-lounge-operations-at-plaza-premium-group-4493991959"
     },
     {
@@ -832,7 +883,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-engineer-technical-civil-at-al-ayuni-investment-and-contracting-company-4500900864"
     },
     {
@@ -849,7 +900,7 @@
       "sc": 0.59,
       "sm": "NEOM (نيوم). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/discoverneom/jobs/"
     },
     {
@@ -866,7 +917,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-director-mobility-planning-co-at-jasara-program-management-company-4492039451"
     },
     {
@@ -883,7 +934,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-of-internal-audit-confidential-company-4467351862"
     },
     {
@@ -900,7 +951,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/technical-director-%E2%80%93-construction-supervision-at-sj-group-4432282565"
     },
     {
@@ -917,7 +968,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/end-user-computing-analyst-at-kaust-king-abdullah-university-of-science-and-technology-4498966064"
     },
     {
@@ -934,7 +985,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cost-planning-manager-playpath-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4500920353"
     },
     {
@@ -951,7 +1002,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-tunnels-and-geotechnical-ag6-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4490234450"
     },
     {
@@ -968,7 +1019,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-data-modeling-cdup2086-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4407180343"
     },
     {
@@ -985,7 +1036,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/design-manager-playpath-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4500923206"
     },
     {
@@ -1002,7 +1053,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-cost-planning-spa4-50012854-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4496614400"
     },
     {
@@ -1019,7 +1070,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-cost-planning-spa4-50012856-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4478444567"
     },
     {
@@ -1036,7 +1087,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-cost-planning-spa4-50012855-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4496609571"
     },
     {
@@ -1053,7 +1104,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-interface-management-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4483844962"
     },
     {
@@ -1070,7 +1121,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-roads-maintenance-ag6-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4490227783"
     },
     {
@@ -1087,7 +1138,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-utilities-commercialization-mas6-2353-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4491833625"
     },
     {
@@ -1104,7 +1155,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-fp-a-supporting-assets-infrastructure-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4477970776"
     },
     {
@@ -1121,7 +1172,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-operational-readiness-20005877-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4442024198"
     },
     {
@@ -1138,7 +1189,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-fls-design-review-engineer-rd-4-1-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4493192647"
     },
     {
@@ -1155,7 +1206,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-fls-design-review-engineer-rd-4-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4493184546"
     },
     {
@@ -1172,7 +1223,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-operational-readiness-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4451154334"
     },
     {
@@ -1189,7 +1240,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/development-manager-playpath-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4500905839"
     },
     {
@@ -1206,7 +1257,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/delivery-project-manager-construction-manager-at-qiddiya-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%A9-4427488751"
     },
     {
@@ -1223,7 +1274,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/finance-transformation-%E2%80%93-manager-at-red-sea-global-4498706034"
     },
     {
@@ -1240,7 +1291,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-%E2%80%93-asset-management-at-red-sea-global-4489740652"
     },
     {
@@ -1257,7 +1308,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-of-finance-at-red-sea-global-hospitality-4494779852"
     },
     {
@@ -1274,7 +1325,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-%E2%80%93-commercial-at-red-sea-global-4490405167"
     },
     {
@@ -1291,25 +1342,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-contract-manager-ccgt-nariyah-at-acwa-4492683746"
-    },
-    {
-      "id": "9d535f5d50d7",
-      "src": "linkedin",
-      "t": "Electrical Engineer",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/electrical-engineer-at-acwa-china-4501048101"
     },
     {
       "id": "bb38b326bb73",
@@ -1325,76 +1359,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/business-development-executive-manager-at-acwa-4497417448"
-    },
-    {
-      "id": "176404513d86",
-      "src": "linkedin",
-      "t": "Senior Planning Engineer",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/senior-planning-engineer-at-acwa-china-4498718067"
-    },
-    {
-      "id": "97ced95af5ac",
-      "src": "linkedin",
-      "t": "Electrical Technician",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/electrical-technician-at-acwa-china-4501039389"
-    },
-    {
-      "id": "8608b0fe8b5e",
-      "src": "linkedin",
-      "t": "HSSE Officer",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/hsse-officer-at-acwa-china-4497420081"
-    },
-    {
-      "id": "7ca3a9b7fbb0",
-      "src": "linkedin",
-      "t": "Plant General Manager",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "director",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/plant-general-manager-at-acwa-china-4497403762"
     },
     {
       "id": "7f5a835825de",
@@ -1410,25 +1376,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/mechanical-engineer-at-acwa-4491609440"
-    },
-    {
-      "id": "a898d1b2f77b",
-      "src": "linkedin",
-      "t": "Field Service Engineer",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/field-service-engineer-at-acwa-china-4501341046"
     },
     {
       "id": "8ae712d4f402",
@@ -1444,7 +1393,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/electrical-engineer-at-acwa-4491620091"
     },
     {
@@ -1461,7 +1410,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/instrumentation-and-control-engineer-at-acwa-4491622157"
     },
     {
@@ -1478,59 +1427,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/performance-engineer-at-acwa-4492350713"
-    },
-    {
-      "id": "2c9ffdcee341",
-      "src": "linkedin",
-      "t": "Technical Manager",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/technical-manager-at-acwa-china-4501340099"
-    },
-    {
-      "id": "398af878ca80",
-      "src": "linkedin",
-      "t": "Shift in Charge",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/shift-in-charge-at-acwa-china-4498709402"
-    },
-    {
-      "id": "201f239534d9",
-      "src": "linkedin",
-      "t": "Manager STP Solid Waste",
-      "co": "Acwa China",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/manager-stp-solid-waste-at-acwa-china-4501340098"
     },
     {
       "id": "b6f362acb109",
@@ -1546,7 +1444,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-chemist-at-nawras-power-company-4493750577"
     },
     {
@@ -1563,8 +1461,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-of-cyber-security-at-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-water-transmission-company-4495273066"
+    },
+    {
+      "id": "64fa5094b7a7",
+      "src": "linkedin",
+      "t": "Tendering Director – Electrical",
+      "co": "شركة بن عميرة - Bin Omairah Company",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/tendering-director-%E2%80%93-electrical-at-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D9%86-%D8%B9%D9%85%D9%8A%D8%B1%D8%A9-bin-omairah-company-4499936709"
     },
     {
       "id": "a25d29fe0edc",
@@ -1580,7 +1495,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-specialist-engineering-and-extract-transform-load-enterprise-at-maaden-4478873093"
     },
     {
@@ -1597,25 +1512,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-specialist-technical-solutions-at-maaden-4479140089"
-    },
-    {
-      "id": "b3f34fb35155",
-      "src": "linkedin",
-      "t": "Lead Specialist, Data & Artificial Intelligence Delivery Management",
-      "co": "Maaden",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/lead-specialist-data-artificial-intelligence-delivery-management-at-maaden-4478436217"
     },
     {
       "id": "999db1d74b4f",
@@ -1631,7 +1529,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/finance-accounting-analyst-at-yanbu-aramco-sinopec-refining-company-yasref-ltd-4493637536"
     },
     {
@@ -1648,25 +1546,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-engineer-rbi-ii-at-maaden-4497567385"
-    },
-    {
-      "id": "0e18e4b27fd7",
-      "src": "linkedin",
-      "t": "Senior Analyst",
-      "co": "Elm Company",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/senior-analyst-at-elm-company-4498489679"
     },
     {
       "id": "542c78de6836",
@@ -1682,7 +1563,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-at-elm-company-4495652110"
     },
     {
@@ -1699,7 +1580,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/principal-at-elm-company-4496905357"
     },
     {
@@ -1716,7 +1597,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/general-manager-at-elm-company-4497426247"
     },
     {
@@ -1733,8 +1614,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/full-stack-developer-at-emdad-by-elm-4494497487"
+    },
+    {
+      "id": "0817a302482e",
+      "src": "linkedin",
+      "t": "Job Vacancy | Electrical Estimation Engineer",
+      "co": "Elmac",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Technology & Product",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/job-vacancy-electrical-estimation-engineer-4499956649"
     },
     {
       "id": "4fff589ff775",
@@ -1750,7 +1648,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-full-stack-developer-at-emdad-by-elm-4492165113"
     },
     {
@@ -1767,7 +1665,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-web-developer-at-emdad-by-elm-4494392060"
     },
     {
@@ -1784,7 +1682,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/ui-ux-designer-at-emdad-by-elm-4499896339"
     },
     {
@@ -1801,7 +1699,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-sitecore-administrator-and-net-developer-at-emdad-by-elm-4495163502"
     },
     {
@@ -1818,7 +1716,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/ai-ml-engineer-at-emdad-by-elm-4500545992"
     },
     {
@@ -1835,7 +1733,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/application-security-engineer-at-emdad-by-elm-4499894269"
     },
     {
@@ -1852,76 +1750,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-data-analyst-bi-developer-at-emdad-by-elm-4498084887"
     },
     {
-      "id": "adb46afaa4dc",
+      "id": "16d7ae7df2e3",
       "src": "linkedin",
-      "t": "Senior Expert, Enterprise Risk Management",
-      "co": "HUMAIN",
+      "t": "Head of Investments - Venture capital and private equity",
+      "co": "Business Umbrella - Recruitment, Training, Consulting, Licensing Healthcare Educ",
       "cy": "Riyadh",
       "ct": "SA",
       "ca": "Finance & Investment",
       "tg": [],
       "sg": [],
-      "sn": "senior",
+      "sn": "director",
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/senior-expert-enterprise-risk-management-at-humain-4495935554"
-    },
-    {
-      "id": "12f486f2049a",
-      "src": "linkedin",
-      "t": "Lead Internal Auditor",
-      "co": "Zakat, Tax and Customs Authority",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Finance & Investment",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/lead-internal-auditor-at-zakat-tax-and-customs-authority-4498747017"
-    },
-    {
-      "id": "9ee398af370e",
-      "src": "linkedin",
-      "t": "NOC Team Lead",
-      "co": "MIS - Al Moammar Information Systems Co.",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/noc-team-lead-at-mis-al-moammar-information-systems-co-4498090131"
-    },
-    {
-      "id": "5ab9ce5e7599",
-      "src": "linkedin",
-      "t": "HPC Computational Scientist",
-      "co": "KAUST (King Abdullah University of Science and Technology)",
-      "cy": "Thuwal",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/hpc-computational-scientist-at-kaust-king-abdullah-university-of-science-and-technology-4498944896"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/head-of-investments-venture-capital-and-private-equity-at-business-umbrella-recruitment-training-consulting-licensing-healthcare-education-real-estate-4501973646"
     },
     {
       "id": "28418658e54d",
@@ -1937,7 +1784,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/chief-officer-sdpo-at-nmdc-energy-4499116854"
     },
     {
@@ -1954,7 +1801,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/construction-director-cogen-project-at-aljomaih-energy-and-water-company-4492290929"
     },
     {
@@ -1971,7 +1818,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/research-infrastructure-manager-at-kaust-king-abdullah-university-of-science-and-technology-4499400352"
     },
     {
@@ -1988,7 +1835,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-of-risk-and-compliance-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4497968069"
     },
     {
@@ -2005,7 +1852,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-faculty-associate-professor-professor-founding-programme-director-music-music-education-and-music-business-entrepreneurship-%E2%80%93-college-of-music-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4494295026"
     },
     {
@@ -2022,7 +1869,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-of-the-research-department-at-prince-sultan-university-4500904683"
     },
     {
@@ -2039,7 +1886,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/common-courses-lead-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4496400746"
     },
     {
@@ -2056,7 +1903,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hpc-senior-systems-administrator-at-kaust-king-abdullah-university-of-science-and-technology-4498958256"
     },
     {
@@ -2073,7 +1920,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-teaching-excellence-operations-at-noon-education-for-everyone-4486797346"
     },
     {
@@ -2090,7 +1937,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/sap-functional-analyst-at-kaust-king-abdullah-university-of-science-and-technology-4496342203"
     },
     {
@@ -2107,8 +1954,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hpc-storage-specialist-at-kaust-king-abdullah-university-of-science-and-technology-4492440465"
+    },
+    {
+      "id": "5ab9ce5e7599",
+      "src": "linkedin",
+      "t": "HPC Computational Scientist",
+      "co": "KAUST (King Abdullah University of Science and Technology)",
+      "cy": "Thuwal",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/hpc-computational-scientist-at-kaust-king-abdullah-university-of-science-and-technology-4498944896"
     },
     {
       "id": "6b11b7f44de1",
@@ -2124,8 +1988,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/marketing-and-admissions-director-at-etonhouse-international-education-arabia-4491780746"
+    },
+    {
+      "id": "29c8bdce8654",
+      "src": "linkedin",
+      "t": "Risk Lead",
+      "co": "Misk Foundation",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Finance & Investment",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/risk-lead-at-misk-foundation-4492602799"
     },
     {
       "id": "8c20d9749c2f",
@@ -2141,7 +2022,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/chief-engineer-at-the-luxury-collection-4498611013"
     },
     {
@@ -2158,7 +2039,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/chief-engineer-i-at-the-luxury-collection-4498609111"
     },
     {
@@ -2175,7 +2056,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-qualification-representative-at-royal-york-property-management-4488987577"
     },
     {
@@ -2192,7 +2073,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/regional-chief-medical-imaging-technologist-at-wa-country-health-service-4499220361"
     },
     {
@@ -2209,7 +2090,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/supply-chain-director-at-magrabi-health-4499825357"
     },
     {
@@ -2226,25 +2107,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/corporate-supply-chain-director-at-magrabi-health-4497402329"
-    },
-    {
-      "id": "7dc22c27ec4e",
-      "src": "linkedin",
-      "t": "Lead Electrical & Instrumentation Engineer",
-      "co": "Exact Technical Solutions Company",
-      "cy": "Khobar",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/lead-electrical-instrumentation-engineer-at-exact-technical-solutions-company-4493450751"
     },
     {
       "id": "eff452c64361",
@@ -2260,7 +2124,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/corporate-finance-director-at-tuwaiq-casting-forging-company-4489923976"
     },
     {
@@ -2277,8 +2141,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/lead-auditor-at-zakat-tax-and-customs-authority-4497435480"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/lead-auditor-at-zakat-tax-and-customs-authority-4500322569"
     },
     {
       "id": "80930ac17eab",
@@ -2294,25 +2158,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/it-systems-leader-at-mosanada-logistics-services-4497791092"
-    },
-    {
-      "id": "29c8bdce8654",
-      "src": "linkedin",
-      "t": "Risk Lead",
-      "co": "Misk Foundation",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Finance & Investment",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/risk-lead-at-misk-foundation-4492602799"
     },
     {
       "id": "ad5fa0ee8621",
@@ -2328,7 +2175,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-government-affairs-market-access-mena-at-edwards-lifesciences-4496462508"
     },
     {
@@ -2345,7 +2192,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/associate-director-built-environment-infrastructure-design-consulting-at-control-risks-4492635034"
     },
     {
@@ -2362,7 +2209,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-academy-and-women%E2%80%99s-team-doctor-at-al-ahli-club-company-4499258462"
     },
     {
@@ -2379,7 +2226,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-of-security-and-safety-%E2%80%93-four-seasons-hotel-madinah-saudi-arabia-at-four-seasons-hotels-resorts-saudi-arabia-4496720829"
     },
     {
@@ -2396,7 +2243,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/organization-development-lead-at-confidential-government-4497773810"
     },
     {
@@ -2413,7 +2260,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/off-plan-sales-licensing-director-at-knowledge-economic-city-4497622915"
     },
     {
@@ -2430,8 +2277,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/insights-and-analytics-lead-at-the-coca-cola-bottling-company-of-saudi-arabia-4500835214"
+    },
+    {
+      "id": "72141fcbaf62",
+      "src": "linkedin",
+      "t": "Procurement Category Lead I",
+      "co": "Alkhorayef Petroleum Company",
+      "cy": "Dammam",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/procurement-category-lead-i-at-alkhorayef-petroleum-company-4499965395"
     },
     {
       "id": "4c278b08c126",
@@ -2447,7 +2311,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/project-manager-%E2%80%93-it-infrastructure-digital-transformation-at-artificial-intelligence-global-company-4500830175"
     },
     {
@@ -2464,7 +2328,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-nurse-medical-ward-pediatrics-at-antal-international-4493492776"
     },
     {
@@ -2481,7 +2345,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hr-strategy-organizational-development-manager-at-confidential-semi-government-4496401220"
     },
     {
@@ -2498,7 +2362,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/financial-regulatory-compliance-executive-director-at-confidential-government-4495926345"
     },
     {
@@ -2515,7 +2379,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hospitality-projects-director-at-knowledge-economic-city-4497654122"
     },
     {
@@ -2532,7 +2396,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-geologist-at-midana-exploration-company-4494282258"
     },
     {
@@ -2549,7 +2413,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/operation-excellence-director-at-tuwaiq-casting-forging-company-4468641976"
     },
     {
@@ -2566,7 +2430,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/talent-management-lead-at-badael-company-4496753536"
     },
     {
@@ -2583,7 +2447,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/channels-activations-lead-at-badael-company-4498156981"
     },
     {
@@ -2600,7 +2464,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/program-director-delivery-at-jasara-program-management-company-4496074350"
     },
     {
@@ -2617,7 +2481,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/private-bank-client-service-executive-middle-east-avp-at-deutsche-bank-4427531139"
     },
     {
@@ -2634,7 +2498,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/allocator-merchandise-planner-the-visitor-head-office-jeddah-at-chalhoub-group-4484396130"
     },
     {
@@ -2651,7 +2515,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-%E2%80%93-e-commerce-fulfillment-riyadh-at-chalhoub-group-4484393297"
     },
     {
@@ -2668,7 +2532,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/transformation-manager-at-al-rabie-saudi-foods-co-4498408487"
     },
     {
@@ -2685,8 +2549,25 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/finance-director-at-kudu-company-for-food-and-catering-4496874674"
+    },
+    {
+      "id": "a7611a496ab0",
+      "src": "linkedin",
+      "t": "Chief Marketing Officer",
+      "co": "Deraah Trading Company",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "executive",
+      "sc": 0.59,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/chief-marketing-officer-at-deraah-trading-company-4501949039"
     },
     {
       "id": "287404746a9d",
@@ -2702,7 +2583,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-anti-fraud-at-emirates-nbd-ksa-4501765857"
     },
     {
@@ -2719,7 +2600,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/data-management-team-lead-at-ejada-4496474487"
     },
     {
@@ -2736,7 +2617,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/director-landscape-parks-at-jasara-program-management-company-4492026938"
     },
     {
@@ -2753,7 +2634,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/quality-reliability-lead-at-taqa-industrialization-energy-services-company-4493003650"
     },
     {
@@ -2770,7 +2651,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-design-experience-at-fina-4492359352"
     },
     {
@@ -2787,25 +2668,8 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/chief-accountant-at-tuwaiq-casting-forging-company-4489969993"
-    },
-    {
-      "id": "c1d7637f5bc0",
-      "src": "linkedin",
-      "t": "Settlement Verification Team Lead",
-      "co": "Principal Buyer | Saudi Power Procurement Company",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.59,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/settlement-verification-team-lead-at-principal-buyer-saudi-power-procurement-company-4498470806"
     },
     {
       "id": "58b1f9ed9134",
@@ -2821,7 +2685,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/lead-inspector-lead-inspection-engineer-civil-at-jal-international-co-ltd-4497784464"
     },
     {
@@ -2838,7 +2702,7 @@
       "sc": 0.59,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/head-of-sales-saudi-arabia-at-apex-group-ltd-4476573866"
     },
     {
@@ -2855,7 +2719,7 @@
       "sc": 0.55,
       "sm": "Public Investment Fund (صندوق الاستثمارات العامة). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/pifsaudi/jobs/"
     },
     {
@@ -2872,7 +2736,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-of-market-conduct-supervision-at-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-insurance-authority-4491841692"
     },
     {
@@ -2889,7 +2753,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/junior-associate-compliance-at-j-awan-capital-4493510196"
     },
     {
@@ -2906,7 +2770,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-compliance-manager-at-j-awan-capital-4493508263"
     },
     {
@@ -2923,7 +2787,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/vice-president-marketing-communications-at-lesha-capital-4462290820"
     },
     {
@@ -2940,8 +2804,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/digital-hub-governance-and-planning-expert-at-zakat-tax-and-customs-authority-4498724977"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/digital-hub-governance-and-planning-expert-at-zakat-tax-and-customs-authority-4499920216"
     },
     {
       "id": "d5c9f21f0748",
@@ -2957,7 +2821,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-incident-management-at-the-saudi-national-bank-snb-4491129381"
     },
     {
@@ -2974,7 +2838,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-database-management-at-the-saudi-national-bank-snb-4491119939"
     },
     {
@@ -2991,7 +2855,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-market-risk-at-the-saudi-national-bank-snb-4494783680"
     },
     {
@@ -3008,7 +2872,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/regulatory-compliance-officer-ksa-at-bank-of-jordan-4493611862"
     },
     {
@@ -3025,7 +2889,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/product-specialist-at-riyad-bank-4494857519"
     },
     {
@@ -3042,7 +2906,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/credit-review-officer-ksa-at-bank-of-jordan-4493633106"
     },
     {
@@ -3059,7 +2923,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-sales-manager-transaction-banking-solutions-at-arab-national-bank-4493817838"
     },
     {
@@ -3076,7 +2940,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/credit-analyst-bank-of-jordan-saudi-arabia-at-bank-of-jordan-4496319961"
     },
     {
@@ -3093,7 +2957,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-planning-and-budget-specialist-at-islamic-development-bank-isdb-4495281574"
     },
     {
@@ -3110,7 +2974,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-full-stack-net-developer-at-confidential-government-4490459456"
     },
     {
@@ -3127,7 +2991,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/data-management-expert-at-confidential-government-4495267567"
     },
     {
@@ -3144,7 +3008,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/digital-hub-governance-and-planning-specialist-at-zakat-tax-and-customs-authority-4499907284"
     },
     {
@@ -3161,7 +3025,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/expert-of-cybersecurity-at-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-insurance-authority-4490653415"
     },
     {
@@ -3178,7 +3042,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-of-it-and-data-audit-department-at-confidential-government-4491122687"
     },
     {
@@ -3195,7 +3059,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-privatization-specialist-at-confidential-government-4491125673"
     },
     {
@@ -3212,25 +3076,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/customer-insights-section-manager-at-zakat-tax-and-customs-authority-4499920215"
-    },
-    {
-      "id": "5de8e1abead1",
-      "src": "linkedin",
-      "t": "Technical Support Specialist",
-      "co": "Confidential Government",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/technical-support-specialist-at-confidential-government-4499598851"
     },
     {
       "id": "87f75aea9a8f",
@@ -3246,7 +3093,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/penetration-testing-vulnerability-management-expert-at-zakat-tax-and-customs-authority-4499912127"
     },
     {
@@ -3263,7 +3110,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-%E2%80%93-control-center-at-confidential-government-4500927537"
     },
     {
@@ -3280,25 +3127,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A3%D9%88%D9%84-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-at-confidential-government-4498409484"
-    },
-    {
-      "id": "d30b1e1fd11f",
-      "src": "linkedin",
-      "t": "incident response and Threat management Expert",
-      "co": "Zakat, Tax and Customs Authority",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/incident-response-and-threat-management-expert-at-zakat-tax-and-customs-authority-4496460620"
     },
     {
       "id": "c7a763a39098",
@@ -3314,25 +3144,59 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/shared-services-excellence-manager-at-confidential-semi-government-4496466856"
     },
     {
-      "id": "af33de51f6b5",
+      "id": "803d405829c8",
       "src": "linkedin",
-      "t": "Confidential Documentation Section Manager",
-      "co": "Zakat, Tax and Customs Authority",
+      "t": "Senior Manager of Support and Planning (Internal Audit)",
+      "co": "Confidential Government",
       "cy": "Riyadh",
       "ct": "SA",
-      "ca": "Strategy & Consulting",
+      "ca": "Finance & Investment",
       "tg": [],
       "sg": [],
       "sn": "senior",
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/confidential-documentation-section-manager-at-zakat-tax-and-customs-authority-4497998981"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/senior-manager-of-support-and-planning-internal-audit-at-confidential-government-4491124601"
+    },
+    {
+      "id": "581108463ed9",
+      "src": "linkedin",
+      "t": "Human Resources Assistant",
+      "co": "Confidential Government",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/human-resources-assistant-at-confidential-government-4498947908"
+    },
+    {
+      "id": "554886348a8a",
+      "src": "linkedin",
+      "t": "Digital Marketing General Manager - Real Estate",
+      "co": "Confidential Government",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Technology & Product",
+      "tg": [],
+      "sg": [],
+      "sn": "director",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/digital-marketing-general-manager-real-estate-at-confidential-government-4497426595"
     },
     {
       "id": "b3bb9719702b",
@@ -3348,7 +3212,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/operation-qa-supervisor-at-zakat-tax-and-customs-authority-4499902660"
     },
     {
@@ -3365,7 +3229,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/firefighting-supervisor-at-zakat-tax-and-customs-authority-4499598735"
     },
     {
@@ -3382,8 +3246,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/reporting-analytics-supervisor-at-zakat-tax-and-customs-authority-4499904971"
+    },
+    {
+      "id": "5f5da0b5c26c",
+      "src": "linkedin",
+      "t": "Business Continuity Senior Specialist",
+      "co": "Zakat, Tax and Customs Authority",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/business-continuity-senior-specialist-at-zakat-tax-and-customs-authority-4499985283"
     },
     {
       "id": "c502a125966d",
@@ -3399,7 +3280,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/train-controller-at-saudi-railway-company-4490427738"
     },
     {
@@ -3416,7 +3297,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-application-development-specialist-at-saudi-railway-company-4495198124"
     },
     {
@@ -3433,7 +3314,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/planning-and-follow-up-senior-specialist-at-zakat-tax-and-customs-authority-4498733697"
     },
     {
@@ -3450,7 +3331,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-accounts-payable-1370-at-team-saudi-4500681617"
     },
     {
@@ -3467,7 +3348,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-operation-excellence-at-saudia-cargo-4491618472"
     },
     {
@@ -3484,7 +3365,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-actuarial-analyst-at-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-insurance-authority-4491833923"
     },
     {
@@ -3501,7 +3382,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/learning-development-coordinator-at-four-seasons-hotels-resorts-saudi-arabia-4496348162"
     },
     {
@@ -3518,8 +3399,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/legal-specialist-at-saudi-railway-company-4494855640"
+    },
+    {
+      "id": "25d9e1bd75e1",
+      "src": "linkedin",
+      "t": "Economic Analysis Expert",
+      "co": "Zakat, Tax and Customs Authority",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/economic-analysis-expert-at-zakat-tax-and-customs-authority-4498392041"
     },
     {
       "id": "1b6dbf80e8f1",
@@ -3535,8 +3433,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/stakeholder-relations-specialist-at-saudi-automobile-motorcycle-federation-4496413643"
+    },
+    {
+      "id": "4d7419f8f04c",
+      "src": "linkedin",
+      "t": "Safety Officer",
+      "co": "Alsalam Aerospace Industries",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/safety-officer-at-alsalam-aerospace-industries-4499949314"
     },
     {
       "id": "4ace21b0b97b",
@@ -3552,7 +3467,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-delivery-programs-at-saudi-entertainment-ventures-seven-4493619665"
     },
     {
@@ -3569,7 +3484,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/staff-nurse-i-endoscopy-transplant-at-king-faisal-specialist-hospital-and-research-center-4492451358"
     },
     {
@@ -3586,7 +3501,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/staff-nurse-iii-medical-surgical-vip-riyadh-at-king-faisal-specialist-hospital-and-research-center-4493614485"
     },
     {
@@ -3603,7 +3518,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/legal-specialist-at-confidential-careers-public-and-private-sector-consulting-4499230598"
     },
     {
@@ -3620,25 +3535,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/quality-improvement-specialist-coordinator-at-national-medical-care-4492690103"
-    },
-    {
-      "id": "884a2d977688",
-      "src": "linkedin",
-      "t": "Talent Acquisition Opportunities",
-      "co": "Riyadh Air | طيران الرياض",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/talent-acquisition-opportunities-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4457493683"
     },
     {
       "id": "c9041db4c7c3",
@@ -3654,7 +3552,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-amos-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4497791477"
     },
     {
@@ -3671,7 +3569,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/engineering-safety-manager-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4495029106"
     },
     {
@@ -3688,7 +3586,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/flight-crew-planning-specialist-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4393477821"
     },
     {
@@ -3705,7 +3603,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-mcc-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4495926990"
     },
     {
@@ -3722,8 +3620,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/technician-i-structures-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4407352178"
+    },
+    {
+      "id": "eb868a98393c",
+      "src": "linkedin",
+      "t": "Licensed Engineer - Cabin",
+      "co": "Riyadh Air | طيران الرياض",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Technology & Product",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/licensed-engineer-cabin-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4501207226"
     },
     {
       "id": "dfabea5f6107",
@@ -3739,7 +3654,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/airport-manager-%E2%80%93-north-america-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4442619341"
     },
     {
@@ -3756,7 +3671,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/airport-manager-cai-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4493774430"
     },
     {
@@ -3773,7 +3688,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/tool-stores-coordinator-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4423232354"
     },
     {
@@ -3790,7 +3705,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-cargo-systems-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4495052066"
     },
     {
@@ -3807,7 +3722,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/aircraft-maintenance-technician-airframe-powerplant-b1-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4446758024"
     },
     {
@@ -3824,7 +3739,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/operator-gse-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4423221449"
     },
     {
@@ -3841,7 +3756,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/airframe-powerplant-engineer-b1-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4330041173"
     },
     {
@@ -3858,7 +3773,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/a321-cadre-check-pilot-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4457607503"
     },
     {
@@ -3875,7 +3790,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/mcc-engineer-dmm-at-air-arabia-4499272701"
     },
     {
@@ -3892,7 +3807,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/avionics-engineer-b2-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4329639310"
     },
     {
@@ -3909,7 +3824,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/inspector-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4498432237"
     },
     {
@@ -3926,7 +3841,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/operations-controller-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4492144720"
     },
     {
@@ -3943,7 +3858,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cabin-crew-trainer-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4440681763"
     },
     {
@@ -3960,7 +3875,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-sep-standards-and-procedures-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4488683608"
     },
     {
@@ -3977,7 +3892,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cabin-supervisor-direct-entry-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4289300798"
     },
     {
@@ -3994,7 +3909,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/duty-manager-lhr-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4494018957"
     },
     {
@@ -4011,7 +3926,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/flight-following-specialist-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4492163013"
     },
     {
@@ -4028,8 +3943,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/duty-manager-dispatch-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4492145730"
+    },
+    {
+      "id": "dd7d39b5be5c",
+      "src": "linkedin",
+      "t": "Aircraft Maintenance Technician - Avionics B2",
+      "co": "Riyadh Air | طيران الرياض",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/aircraft-maintenance-technician-avionics-b2-at-riyadh-air-%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-4446739999"
     },
     {
       "id": "1a45b41db473",
@@ -4045,25 +3977,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/engineer-ga-equipment-and-process-at-ceer-4493380269"
-    },
-    {
-      "id": "a979519f926d",
-      "src": "linkedin",
-      "t": "Senior Specialist, Quality Confirmation",
-      "co": "CEER",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/senior-specialist-quality-confirmation-at-ceer-4499288031"
     },
     {
       "id": "0de982dae0a8",
@@ -4079,7 +3994,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-financial-risk-management-at-ceer-4478770329"
     },
     {
@@ -4096,7 +4011,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-it-operations-at-ceer-4500251418"
     },
     {
@@ -4113,7 +4028,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-sales-advisor-at-ceer-4449672963"
     },
     {
@@ -4130,25 +4045,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/technician-after-sales-at-ceer-4477611282"
-    },
-    {
-      "id": "32a1bd31e614",
-      "src": "linkedin",
-      "t": "Risk Consultant",
-      "co": "CEERISK Arabia",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/risk-consultant-at-ceerisk-arabia-4498671469"
     },
     {
       "id": "8d9119628baf",
@@ -4164,7 +4062,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-specialist-hr-digitalization-at-ceer-4493632333"
     },
     {
@@ -4181,7 +4079,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/associate-technician-after-sales-mobile-service-at-ceer-4477497826"
     },
     {
@@ -4198,7 +4096,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-financial-planning-and-analysis-at-ceer-4497671477"
     },
     {
@@ -4215,7 +4113,7 @@
       "sc": 0.55,
       "sm": "New Murabba (المربع الجديد). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/newmurabba/jobs/"
     },
     {
@@ -4232,7 +4130,7 @@
       "sc": 0.55,
       "sm": "Diriyah Gate Limited Company (شركة الدرعية المحدودة). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/dgda-sa/jobs/"
     },
     {
@@ -4249,7 +4147,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-ai-engineer-at-confidential-company-4497611929"
     },
     {
@@ -4266,7 +4164,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/data-scientist-%E2%80%93-grid-analytics-at-intech-automation-intelligence-4499265032"
     },
     {
@@ -4283,7 +4181,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/ai-engineer-at-wisayah-investment-company-4500665647"
     },
     {
@@ -4300,25 +4198,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-finance-associate-at-naphora-games-group-4500672675"
-    },
-    {
-      "id": "7bab37260242",
-      "src": "linkedin",
-      "t": "Senior Backend Engineer",
-      "co": "NAPHORA GAMES GROUP",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/senior-backend-engineer-at-naphora-games-group-4500274015"
     },
     {
       "id": "16b32ae4afce",
@@ -4334,7 +4215,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/accounting-manager-at-swatch-group-4494471783"
     },
     {
@@ -4351,7 +4232,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/human-resources-officer-at-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%AD-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-al-rabih-real-estate-development-co-4499911130"
     },
     {
@@ -4368,7 +4249,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/design-supervisor-at-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%AD-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-al-rabih-real-estate-development-co-4499908191"
     },
     {
@@ -4385,7 +4266,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/crm-data-analysis-senior-specialist-at-al-ahli-club-company-4493643181"
     },
     {
@@ -4402,8 +4283,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/real-estate-commercial-manager-at-dedicated-housing-company-4380076915"
+    },
+    {
+      "id": "ad40bd7b96b6",
+      "src": "linkedin",
+      "t": "Human Resources Manager",
+      "co": "Faisal Abdullah Bin Saedan Investment & Real Estate Development Company",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/human-resources-manager-at-faisal-abdullah-bin-saedan-investment-real-estate-development-company-4501978101"
     },
     {
       "id": "ada77ea00a9a",
@@ -4419,7 +4317,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/yardi-administrator-leasing-at-unified-real-estate-development-company-4497119771"
     },
     {
@@ -4436,7 +4334,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-at-jubail-and-yanbu-industrial-cities-services-company-jabeen-4500906634"
     },
     {
@@ -4453,7 +4351,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/electrical-maintenance-engineer-at-jeddah-cables-company-4494274559"
     },
     {
@@ -4470,25 +4368,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-technical-cooperation-specialist-at-islamic-development-bank-isdb-4501767617"
-    },
-    {
-      "id": "464cfdfbe7af",
-      "src": "linkedin",
-      "t": "Senior Local Content Specialist",
-      "co": "Riyadh Cables Group",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/senior-local-content-specialist-at-riyadh-cables-group-4493329438"
     },
     {
       "id": "e3b27bdc1513",
@@ -4504,7 +4385,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/sales-associate-villeroy-boch-saudi-national-at-sara-group-4496457529"
     },
     {
@@ -4521,7 +4402,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/recruitment-coordinator-at-mobco-group-4493999532"
     },
     {
@@ -4538,7 +4419,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/financial-planning-and-analysis-manager-at-reef-group-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%B1%D9%8A%D9%81-4499227297"
     },
     {
@@ -4555,25 +4436,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/international-regulatory-affairs-supervisor-at-reef-group-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%B1%D9%8A%D9%81-4501770022"
-    },
-    {
-      "id": "7392ab6bf2a5",
-      "src": "linkedin",
-      "t": "Program Management Consultant",
-      "co": "Jones Group International, LLC",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/program-management-consultant-at-jones-group-international-llc-4501032391"
     },
     {
       "id": "1fb03eb7c0ab",
@@ -4589,8 +4453,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/port-operation-supervisor-night-shifts-at-king-abdullah-port-4499903120"
+    },
+    {
+      "id": "676f6aea836d",
+      "src": "linkedin",
+      "t": "Consultant Vascular Surgery",
+      "co": "King Faisal Specialist Hospital and Research Center",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/consultant-vascular-surgery-at-king-faisal-specialist-hospital-and-research-center-4499219609"
     },
     {
       "id": "2570a2a6f308",
@@ -4606,7 +4487,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/storekeeper-at-red-sea-global-hospitality-4490642980"
     },
     {
@@ -4623,7 +4504,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/social-media-manager-at-red-sea-global-4491395244"
     },
     {
@@ -4640,7 +4521,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/risk-operations-manager-at-red-sea-global-4499901558"
     },
     {
@@ -4657,7 +4538,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-document-controller-at-red-sea-global-4489373567"
     },
     {
@@ -4674,7 +4555,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/mechanical-electrical-and-plumbing-engineer-at-red-sea-global-4494276883"
     },
     {
@@ -4691,7 +4572,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/shift-engineer-at-red-sea-global-hospitality-4496282166"
     },
     {
@@ -4708,7 +4589,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-residential-marketing-at-red-sea-global-4491923807"
     },
     {
@@ -4725,7 +4606,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-health-safety-at-red-sea-global-4492609057"
     },
     {
@@ -4742,7 +4623,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-manager-%E2%80%93-asset-management-at-red-sea-global-4489730832"
     },
     {
@@ -4759,7 +4640,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/project-accounting-manager-at-red-sea-global-4494826701"
     },
     {
@@ -4776,7 +4657,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-coordinator-transport-and-distribution-at-red-sea-global-4489390182"
     },
     {
@@ -4793,7 +4674,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/kitchen-and-laundry-technician-at-red-sea-global-hospitality-4495001657"
     },
     {
@@ -4810,7 +4691,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/spa-receptionist-at-red-sea-global-hospitality-4492147227"
     },
     {
@@ -4827,7 +4708,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/office-manager-at-red-sea-global-4492334997"
     },
     {
@@ -4844,7 +4725,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-specialist-finance-at-red-sea-global-4495181485"
     },
     {
@@ -4861,7 +4742,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-engine-engineer-at-red-sea-gateway-terminal-4496926130"
     },
     {
@@ -4878,7 +4759,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/crane-electrical-technician-at-red-sea-gateway-terminal-4492181723"
     },
     {
@@ -4895,7 +4776,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/mobile-equipment-electrical-technician-at-red-sea-gateway-terminal-4492190453"
     },
     {
@@ -4912,7 +4793,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/commercial-manager-at-red-sea-security-4490223953"
     },
     {
@@ -4929,7 +4810,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/project-accounting-senior-specialist-at-red-sea-global-4494829530"
     },
     {
@@ -4946,7 +4827,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/qc-electrical-inspector-at-alkhorayef-water-power-technologies-awpt-4495487865"
     },
     {
@@ -4963,7 +4844,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/storekeeper-at-nawras-power-company-4486370279"
     },
     {
@@ -4980,8 +4861,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/field-operator-at-nawras-power-company-4486025979"
+    },
+    {
+      "id": "736cc7b21311",
+      "src": "linkedin",
+      "t": "Saudization & GR Specialist",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/saudization-gr-specialist-at-alkhorayef-water-power-technologies-awpt-4499971957"
     },
     {
       "id": "98ca3d7c822a",
@@ -4997,8 +4895,127 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/safety-manager-at-alkhorayef-water-power-technologies-awpt-4496460760"
+    },
+    {
+      "id": "c3625db94048",
+      "src": "linkedin",
+      "t": "Customer Service Coordinator",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/customer-service-coordinator-at-alkhorayef-water-power-technologies-awpt-4498389243"
+    },
+    {
+      "id": "81dcc7edafa4",
+      "src": "linkedin",
+      "t": "Electrical Technician",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/electrical-technician-at-alkhorayef-water-power-technologies-awpt-4499580241"
+    },
+    {
+      "id": "73dab7c4017f",
+      "src": "linkedin",
+      "t": "Payroll Specialist",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/payroll-specialist-at-alkhorayef-water-power-technologies-awpt-4495490560"
+    },
+    {
+      "id": "5c2dfe9fb3c5",
+      "src": "linkedin",
+      "t": "Plant Operator",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/plant-operator-at-alkhorayef-water-power-technologies-awpt-4499574495"
+    },
+    {
+      "id": "6812b4682461",
+      "src": "linkedin",
+      "t": "Mechanical Technician",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/mechanical-technician-at-alkhorayef-water-power-technologies-awpt-4499582072"
+    },
+    {
+      "id": "7fba81d3c3c6",
+      "src": "linkedin",
+      "t": "Instrumentation Technician",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/instrumentation-technician-at-alkhorayef-water-power-technologies-awpt-4496472543"
+    },
+    {
+      "id": "7ec418fbcaa1",
+      "src": "linkedin",
+      "t": "Manpower Vendor Billing Officer",
+      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/manpower-vendor-billing-officer-at-alkhorayef-water-power-technologies-awpt-4499967931"
     },
     {
       "id": "a0c045cef036",
@@ -5014,7 +5031,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/autonomous-engineer-power-system-digitalization-engineer-at-riyadh-cement-company-4499870031"
     },
     {
@@ -5031,8 +5048,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/engineer-at-samsung-e-a-saudi-arabia-4498695113"
+    },
+    {
+      "id": "7c9a8903ea3e",
+      "src": "linkedin",
+      "t": "Health Safety Environment Engineer",
+      "co": "SAMSUNG E&A Saudi Arabia",
+      "cy": "Jubail",
+      "ct": "SA",
+      "ca": "Technology & Product",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/health-safety-environment-engineer-at-samsung-e-a-saudi-arabia-4501223723"
     },
     {
       "id": "eede40e2ee03",
@@ -5048,7 +5082,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/power-system-engineer-at-solutions-valley-by-saudi-energy-4491391840"
     },
     {
@@ -5065,42 +5099,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cybersecurity-senior-specialist-grc-at-jigpc-jazan-integrated-gasification-and-power-company-4490280631"
-    },
-    {
-      "id": "98a317ae4adc",
-      "src": "linkedin",
-      "t": "EMD - Cogen Project",
-      "co": "Aljomaih Energy and Water Company",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Operations & Execution",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/emd-cogen-project-at-aljomaih-energy-and-water-company-4492414074"
-    },
-    {
-      "id": "e5ab32485554",
-      "src": "linkedin",
-      "t": "Principal Specialist, BU Data Domain",
-      "co": "Maaden",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/principal-specialist-bu-data-domain-at-maaden-4478863484"
     },
     {
       "id": "bf2b10ea7446",
@@ -5116,7 +5116,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/principal-specialist-international-research-development-scientist-at-maaden-4479124727"
     },
     {
@@ -5133,7 +5133,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/engineer-mine-ii-at-maaden-4494867279"
     },
     {
@@ -5150,7 +5150,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-material-inventory-management-at-maaden-4499838954"
     },
     {
@@ -5167,25 +5167,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-exploration-at-maaden-4486036439"
-    },
-    {
-      "id": "82bb6c318729",
-      "src": "linkedin",
-      "t": "Manager, Data & AI Portfolio & Project Management",
-      "co": "Maaden",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/manager-data-ai-portfolio-project-management-at-maaden-4478420763"
     },
     {
       "id": "feac914f6a07",
@@ -5201,7 +5184,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/principal-engineer-process-pap-at-maaden-4495169659"
     },
     {
@@ -5218,7 +5201,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/project-installation-engineer-hvac-coils-at-matar-holding-company-4501773773"
     },
     {
@@ -5235,7 +5218,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/commercial-analyst-at-saudia-dairy-foodstuff-company-sadafco-4490440874"
     },
     {
@@ -5252,7 +5235,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-cataloguing-standardization-at-maaden-4500927349"
     },
     {
@@ -5269,7 +5252,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/fire-engineer-at-tuwaiq-casting-forging-company-4494181317"
     },
     {
@@ -5286,25 +5269,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/supplier-quality-engineer-at-advanced-metals-company-amco-4493644659"
     },
     {
-      "id": "d4d8a5ec6e2b",
+      "id": "a1f991481861",
       "src": "linkedin",
-      "t": "Digital Content Creator",
-      "co": "Mada Al Saudia for Trading & Development",
+      "t": "Performance & Learning Assistant Manager/Manager – HR",
+      "co": "American Express Saudi Arabia",
       "cy": "Riyadh",
       "ct": "SA",
-      "ca": "Technology & Product",
+      "ca": "Strategy & Consulting",
       "tg": [],
       "sg": [],
-      "sn": "mid",
+      "sn": "senior",
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/digital-content-creator-at-mada-al-saudia-for-trading-development-4501721630"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/performance-learning-assistant-manager-manager-%E2%80%93-hr-at-american-express-saudi-arabia-4499597789"
     },
     {
       "id": "eb76f4250884",
@@ -5320,7 +5303,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-project-base-metals-projects-at-maaden-4486036438"
     },
     {
@@ -5337,7 +5320,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/it-service-delivery-manager-at-tuwaiq-casting-forging-company-4479048026"
     },
     {
@@ -5354,7 +5337,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-contract-management-at-maaden-4500572902"
     },
     {
@@ -5371,7 +5354,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/construction-manager-marine-at-saudi-pan-kingdom-company-sapac-4496440064"
     },
     {
@@ -5388,7 +5371,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/technical-office-engineer-mep-at-saudi-pan-kingdom-company-sapac-4496194502"
     },
     {
@@ -5405,7 +5388,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/grp-continuous-winding-machine-production-engineer-operator-at-saudi-pipe-system-4492389604"
     },
     {
@@ -5422,7 +5405,7 @@
       "sc": 0.55,
       "sm": "Communications and Information Technology Commission (هيئة الاتصالات وتقنية المعلومات). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/citc-ksa/jobs/"
     },
     {
@@ -5439,42 +5422,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/it-shift-technician-at-saudi-avito-information-technology-limited-company-4494510524"
-    },
-    {
-      "id": "05afd23eb1c0",
-      "src": "linkedin",
-      "t": "Cost Control Engineer",
-      "co": "Mohammad Al Habib Real Estate Co. | شركة محمد الحبيب العقارية",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/cost-control-engineer-at-mohammad-al-habib-real-estate-co-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%A8-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-4472170958"
-    },
-    {
-      "id": "5e8dc19d1dcd",
-      "src": "linkedin",
-      "t": "PMO Engineer",
-      "co": "Mohammad Al Habib Real Estate Co. | شركة محمد الحبيب العقارية",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/pmo-engineer-at-mohammad-al-habib-real-estate-co-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AD%D8%A8%D9%8A%D8%A8-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-4494289031"
     },
     {
       "id": "0b4a2860643a",
@@ -5490,25 +5439,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/accountant-at-aqarat-real-estate-development-company-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-4483528986"
-    },
-    {
-      "id": "2c9994fbdfce",
-      "src": "linkedin",
-      "t": "مدير حسابات",
-      "co": "AlSaif_RealEstate",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-4499165341"
     },
     {
       "id": "517b7d90d204",
@@ -5524,7 +5456,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/global-market-and-impact-advisor-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D9%84%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1%D8%A7%D8%AA-at-national-infrastructure-fund-infra-4499275013"
     },
     {
@@ -5541,14 +5473,14 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-at-taraf-real-estate-development-i-%D8%AA%D8%B1%D9%81-%D9%84%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-4500808707"
     },
     {
-      "id": "25d9e1bd75e1",
+      "id": "d5cddaa8d204",
       "src": "linkedin",
-      "t": "Economic Analysis Expert",
-      "co": "Zakat, Tax and Customs Authority",
+      "t": "سكرتير تنفيذي سعودي",
+      "co": "Ons Real Estate | أنس للاستثمار والتطوير العقاري",
       "cy": "Riyadh",
       "ct": "SA",
       "ca": "Strategy & Consulting",
@@ -5558,8 +5490,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/economic-analysis-expert-at-zakat-tax-and-customs-authority-4498392041"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/%D8%B3%D9%83%D8%B1%D8%AA%D9%8A%D8%B1-%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-at-ons-real-estate-%D8%A3%D9%86%D8%B3-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-4500345381"
     },
     {
       "id": "17adc725ad24",
@@ -5575,7 +5507,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-or-principal-transportation-planner-at-american-planning-association-massachusetts-chapter-4499339187"
     },
     {
@@ -5592,7 +5524,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/emergency-medicine-specialist-ems-at-national-medical-care-4492342734"
     },
     {
@@ -5609,7 +5541,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/echo-specialist-at-national-medical-care-4492335902"
     },
     {
@@ -5626,7 +5558,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/respiratory-therapist-at-national-medical-care-4495194272"
     },
     {
@@ -5643,7 +5575,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/service-desk-engineer-at-tangent-international-4493479881"
     },
     {
@@ -5660,7 +5592,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/encoder-at-national-medical-care-4497436360"
     },
     {
@@ -5677,7 +5609,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/maintenance-engineer-at-napco-national-4495162952"
     },
     {
@@ -5694,7 +5626,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/telephony-engineer-at-tangent-international-4493092472"
     },
     {
@@ -5711,7 +5643,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cloud-specialist-at-network-international-4500284940"
     },
     {
@@ -5728,7 +5660,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/aramco-smp-jobs-openings-at-jal-international-co-ltd-4498683754"
     },
     {
@@ -5745,25 +5677,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/physical-therapist-at-national-medical-care-4490876967"
-    },
-    {
-      "id": "67266d439fc7",
-      "src": "linkedin",
-      "t": "MAINTENANCE TECHNICIAN",
-      "co": "Napco National",
-      "cy": "Dammam",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/maintenance-technician-at-napco-national-4497666652"
     },
     {
       "id": "fe4c986bf182",
@@ -5779,7 +5694,7 @@
       "sc": 0.55,
       "sm": "Heritage Commission (هيئة التراث). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/heritage-commission-sa/jobs/"
     },
     {
@@ -5796,7 +5711,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/account-management-specialist-at-jubail-and-yanbu-industrial-cities-services-company-jabeen-4498387743"
     },
     {
@@ -5813,7 +5728,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/instrumentation-automation-maintenance-manager-at-tuwaiq-casting-forging-company-4500856631"
     },
     {
@@ -5830,7 +5745,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/customer-service-officer-at-jubaili-bros-4498752535"
     },
     {
@@ -5847,7 +5762,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/forging-sr-engineer-at-tuwaiq-casting-forging-company-4443328622"
     },
     {
@@ -5864,7 +5779,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/onboarding-officer-at-binzagr-for-industry-and-maintenance-4492603558"
     },
     {
@@ -5881,7 +5796,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/area-manager-at-ihr-international-human-resources-4496176232"
     },
     {
@@ -5898,7 +5813,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/welding-engineer-saudi-arabia-oil-gas-projects-at-hudson-it-and-manpower-4501599238"
     },
     {
@@ -5915,7 +5830,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/2nd-officer-dpo-at-nmdc-energy-4499140088"
     },
     {
@@ -5932,25 +5847,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/technician-1-at-olayan-energy-ltd-4498143863"
     },
     {
-      "id": "615fa099badc",
+      "id": "98a317ae4adc",
       "src": "linkedin",
-      "t": "Specialist, GRC (Governance, Risk & Compliance)",
-      "co": "LUMA Energy",
-      "cy": "NEOM",
+      "t": "EMD - Cogen Project",
+      "co": "Aljomaih Energy and Water Company",
+      "cy": "Riyadh",
       "ct": "SA",
-      "ca": "Strategy & Consulting",
+      "ca": "Operations & Execution",
       "tg": [],
       "sg": [],
       "sn": "mid",
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/specialist-grc-governance-risk-compliance-at-luma-energy-4497563340"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/emd-cogen-project-at-aljomaih-energy-and-water-company-4492414074"
     },
     {
       "id": "8fcafe152b87",
@@ -5966,7 +5881,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hvac-technician-%E2%80%93-golf-villas-resort-residences-four-seasons-resort-red-sea-at-four-seasons-hotels-resorts-saudi-arabia-4483714340"
     },
     {
@@ -5983,7 +5898,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/first-team-translator-at-al-qadsiah-saudi-club-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-4495292657"
     },
     {
@@ -6000,7 +5915,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A9-at-asas-for-developing-operating-industrial-cities-4500250390"
     },
     {
@@ -6017,7 +5932,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/assistant-purchasing-manager-at-saudia-dairy-foodstuff-company-sadafco-4494832326"
     },
     {
@@ -6034,7 +5949,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/business-development-officer-ooh-at-saudia-dairy-foodstuff-company-sadafco-4495482207"
     },
     {
@@ -6051,7 +5966,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-electrical-technician-at-al-watania-poultry-saudi-arabia-4501762796"
     },
     {
@@ -6068,7 +5983,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/customs-investigation-senior-specialist-at-zakat-tax-and-customs-authority-4499598240"
     },
     {
@@ -6085,7 +6000,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/area-sales-manager-out-of-home-horeca-at-saudia-dairy-foodstuff-company-sadafco-4494538469"
     },
     {
@@ -6102,8 +6017,42 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/indirect-tax-litigation-section-manager-at-zakat-tax-and-customs-authority-4499911581"
+    },
+    {
+      "id": "a744f0da2b3e",
+      "src": "linkedin",
+      "t": "Legal & Compliance Counsel GCC",
+      "co": "Sandoz",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/legal-compliance-counsel-gcc-at-sandoz-4393514514"
+    },
+    {
+      "id": "9fdbdd0a8f9b",
+      "src": "linkedin",
+      "t": "Hiring: PRO / Government Relations Officer – Riyadh (Saudi's Only)",
+      "co": "ASQ INTERNATIONAL Food & Beverages Co. Ltd",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/hiring-pro-government-relations-officer-%E2%80%93-riyadh-saudi-s-only-at-asq-international-food-beverages-co-ltd-4497424719"
     },
     {
       "id": "73ac6dfaf294",
@@ -6119,7 +6068,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/junior-it-technical-support-at-reza-investment-company-ltd-4498224192"
     },
     {
@@ -6136,7 +6085,7 @@
       "sc": 0.55,
       "sm": "Ministry of Commerce (وزارة التجارة). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/ministry-of-commerce-saudiarabia/jobs/"
     },
     {
@@ -6153,7 +6102,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/programme-counselor-gcc-national-at-the-university-of-manchester-dubai-4493405665"
     },
     {
@@ -6170,7 +6119,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/faculty-accounting-finance-at-university-of-prince-mugrin-4495005430"
     },
     {
@@ -6187,8 +6136,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/executive-assistant-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4496899994"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/executive-assistant-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4498713703"
     },
     {
       "id": "f0cd3620ae8a",
@@ -6204,7 +6153,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/risk-and-compliance-specialist-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4497964298"
     },
     {
@@ -6221,7 +6170,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/associate-professor-professor-%E2%80%93-information-systems-data-science-and-artificial-intelligence-at-imam-abdulrahman-bin-faisal-university-4498983885"
     },
     {
@@ -6238,7 +6187,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/faculty-positions-in-theatre-and-performing-arts-at-riyadh-university-of-arts-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-4491398249"
     },
     {
@@ -6255,7 +6204,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-instructional-designer-at-university-of-prince-mugrin-4498414451"
     },
     {
@@ -6272,25 +6221,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/research-assistant-at-prince-sultan-university-4500594999"
-    },
-    {
-      "id": "bbd5e26ef881",
-      "src": "linkedin",
-      "t": "Associate Manager, Annual Meeting Management",
-      "co": "Islamic Development Bank (IsDB)",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/associate-manager-annual-meeting-management-at-islamic-development-bank-isdb-4489733972"
     },
     {
       "id": "29f097f7ed33",
@@ -6306,25 +6238,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/assistant-professor-of-practice-business-analytics-at-university-of-new-haven-4499025029"
-    },
-    {
-      "id": "f6ae23e13fcf",
-      "src": "linkedin",
-      "t": "Senior Resource Mobilization Specialist",
-      "co": "Islamic Development Bank (IsDB)",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "senior",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/senior-resource-mobilization-specialist-at-islamic-development-bank-isdb-4489751091"
     },
     {
       "id": "bb338e577e8f",
@@ -6340,7 +6255,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/architectural-engineer-at-prince-sultan-university-4499315686"
     },
     {
@@ -6357,8 +6272,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/sports-coach-at-university-of-prince-mugrin-4491110178"
+    },
+    {
+      "id": "e1c774a58534",
+      "src": "linkedin",
+      "t": "Student Mobility Specialist",
+      "co": "King Fahd University of Petroleum & Minerals - KFUPM",
+      "cy": "Dhahran",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/student-mobility-specialist-at-king-fahd-university-of-petroleum-minerals-kfupm-4499811765"
     },
     {
       "id": "ba09287062ef",
@@ -6374,7 +6306,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-sales-engineer-at-national-contracting-company-4494780833"
     },
     {
@@ -6391,7 +6323,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-calibration-engineer-at-arab-center-for-engineering-studies-4491218993"
     },
     {
@@ -6408,7 +6340,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/delay-analysis-specialist-at-national-contracting-company-4497114829"
     },
     {
@@ -6425,25 +6357,42 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/process-improvement-engineer-at-napco-national-4495172601"
     },
     {
-      "id": "e1c774a58534",
+      "id": "9e1c9d1ead87",
       "src": "linkedin",
-      "t": "Student Mobility Specialist",
-      "co": "King Fahd University of Petroleum & Minerals - KFUPM",
-      "cy": "Dhahran",
+      "t": "Business Development Manager",
+      "co": "Manpower Saudi Arabia",
+      "cy": "Riyadh",
       "ct": "SA",
       "ca": "Strategy & Consulting",
       "tg": [],
       "sg": [],
-      "sn": "mid",
+      "sn": "senior",
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/student-mobility-specialist-at-king-fahd-university-of-petroleum-minerals-kfupm-4499811765"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/business-development-manager-at-manpower-saudi-arabia-4501929488"
+    },
+    {
+      "id": "1e95f9adb72c",
+      "src": "linkedin",
+      "t": "Manufacturing Junior Engineer",
+      "co": "Alkhorayef Petroleum Company",
+      "cy": "Dammam",
+      "ct": "SA",
+      "ca": "Technology & Product",
+      "tg": [],
+      "sg": [],
+      "sn": "junior",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/manufacturing-junior-engineer-at-alkhorayef-petroleum-company-4499967997"
     },
     {
       "id": "67e67b15eace",
@@ -6459,7 +6408,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/parent-relations-officer-at-maarif-education-4494283381"
     },
     {
@@ -6476,7 +6425,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/mass-recruiter-teachers-school-supervisors-at-noon-education-for-everyone-4489024751"
     },
     {
@@ -6493,7 +6442,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/english-supervisor-at-maarif-education-4490455829"
     },
     {
@@ -6510,7 +6459,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/social-science-teacher-at-maarif-education-4499902009"
     },
     {
@@ -6527,7 +6476,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-product-engineer-at-noon-education-for-everyone-4480248962"
     },
     {
@@ -6544,7 +6493,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/assistant-store-keeper-at-napco-national-4495168719"
     },
     {
@@ -6561,7 +6510,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/accounting-officer-at-napco-national-4498172999"
     },
     {
@@ -6578,7 +6527,7 @@
       "sc": 0.55,
       "sm": "Ministry of Culture (وزارة الثقافة). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/ministry-of-culture-sa/jobs/"
     },
     {
@@ -6595,7 +6544,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/business-analyst-at-confidential-careers-public-and-private-sector-consulting-4499231557"
     },
     {
@@ -6612,7 +6561,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/medical-insurance-officer-at-islamic-development-bank-isdb-4501775286"
     },
     {
@@ -6629,7 +6578,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/guest-relation-agent-at-the-ritz-carlton-hotel-company-l-l-c-4428706876"
     },
     {
@@ -6646,8 +6595,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/concierge-agent-at-the-ritz-carlton-hotel-company-l-l-c-4446930148"
+    },
+    {
+      "id": "ab1b23aaa9c0",
+      "src": "linkedin",
+      "t": "Curator",
+      "co": "Faena The Red Sea",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/curator-at-faena-the-red-sea-4491961080"
     },
     {
       "id": "6274cbd97ed0",
@@ -6663,7 +6629,7 @@
       "sc": 0.55,
       "sm": "Shura Council (مجلس الشورى). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/shura-council-sa/jobs/"
     },
     {
@@ -6680,7 +6646,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cme-sales-infrastructure-manager-at-bureau-veritas-4497786599"
     },
     {
@@ -6697,7 +6663,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/academy-assistant-coach-foundation-phase-at-al-qadsiah-saudi-club-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-4496081238"
     },
     {
@@ -6714,7 +6680,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-sales-executive-at-olayan-saudi-holding-company-4490469788"
     },
     {
@@ -6731,7 +6697,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/project-manager-ohiose-at-ohio-economic-development-association-4495206928"
     },
     {
@@ -6748,25 +6714,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-credit-risk-analyst-at-the-arab-energy-fund-4492332965"
-    },
-    {
-      "id": "9f1457038b7d",
-      "src": "linkedin",
-      "t": "Consultant, Family Medicine & Urgent Care",
-      "co": "King Faisal Specialist Hospital and Research Center",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/consultant-family-medicine-urgent-care-at-king-faisal-specialist-hospital-and-research-center-4492403467"
     },
     {
       "id": "9d545131f454",
@@ -6782,7 +6731,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/firmenkundenberater-in-m-w-d-at-raiffeisenlandesbank-nieder%C3%B6sterreich-wien-ag-4478784745"
     },
     {
@@ -6799,7 +6748,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/privatkunden-berater-in-w-m-d-at-raiffeisenlandesbank-nieder%C3%B6sterreich-wien-ag-4390831858"
     },
     {
@@ -6816,25 +6765,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/fitness-trainer-at-sportplex-saudi-arabia-4498411043"
-    },
-    {
-      "id": "0b7343c77753",
-      "src": "linkedin",
-      "t": "Spa Therapist",
-      "co": "SportPlex Saudi Arabia",
-      "cy": "Jeddah",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/spa-therapist-at-sportplex-saudi-arabia-4498094714"
     },
     {
       "id": "be0d48085dcb",
@@ -6850,25 +6782,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/branch-sales-manager-at-kun-sports-4498974220"
-    },
-    {
-      "id": "37046e562835",
-      "src": "linkedin",
-      "t": "مدرب تايكوندو",
-      "co": "أكاديمية فارس الرياضية | Fares Sports Academy",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/%D9%85%D8%AF%D8%B1%D8%A8-%D8%AA%D8%A7%D9%8A%D9%83%D9%88%D9%86%D8%AF%D9%88-at-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D9%81%D8%A7%D8%B1%D8%B3-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-fares-sports-academy-4499184682"
     },
     {
       "id": "8ace096f417b",
@@ -6884,7 +6799,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hr-trainer-at-future-skills-higher-training-institute-4501770299"
     },
     {
@@ -6901,7 +6816,7 @@
       "sc": 0.55,
       "sm": "Ministry of Foreign Affairs (وزارة الخارجية). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/ministry-of-foreign-affairs-saudi-arabia/jobs/"
     },
     {
@@ -6918,7 +6833,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%87%D9%8A-%D8%A8%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D9%85%D8%B1%D8%A7%D9%82%D8%A8-%D9%80%D8%A9-%D8%AC%D9%88%D9%8A-at-saudi-air-navigation-services-4498959984"
     },
     {
@@ -6935,7 +6850,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/automation-systems-technical-specialist-at-saudi-air-navigation-services-4500691383"
     },
     {
@@ -6952,7 +6867,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-strategic-communications-at-saudia-cargo-4497428751"
     },
     {
@@ -6969,8 +6884,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/first-officer-a321-at-aviation-jobsearch-europa-4501524831"
+    },
+    {
+      "id": "67266d439fc7",
+      "src": "linkedin",
+      "t": "MAINTENANCE TECHNICIAN",
+      "co": "Napco National",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/maintenance-technician-at-napco-national-4495162958"
     },
     {
       "id": "916f9b72f0ce",
@@ -6986,7 +6918,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/technician-at-napco-national-4491581628"
     },
     {
@@ -7003,7 +6935,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/shift-supervisor-warehouse-and-shipping-at-guardian-industries-4470410452"
     },
     {
@@ -7020,7 +6952,7 @@
       "sc": 0.55,
       "sm": "Ministry of Interior (وزارة الداخلية). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/saudimoi/jobs/"
     },
     {
@@ -7037,7 +6969,7 @@
       "sc": 0.55,
       "sm": "Ministry of Defense (وزارة الدفاع). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/ministry-of-defence-saudi-arabia/jobs/"
     },
     {
@@ -7054,7 +6986,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/revenue-accountant-at-healthcare-company-4496441521"
     },
     {
@@ -7071,7 +7003,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-sports-medicine-cct-american-board-riyadh-saudi-arabia-at-sylvcare-for-healthcare-recruitment-4495681990"
     },
     {
@@ -7088,7 +7020,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/laboratory-technician-at-healthcare-company-4496436756"
     },
     {
@@ -7105,7 +7037,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-ent-subspecialties-dammam-riyadh-saudi-arabia-at-sylvcare-for-healthcare-recruitment-4495901141"
     },
     {
@@ -7122,7 +7054,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/internal-auditor-at-confidential-healthcare-and-life-sciences-company-4498962990"
     },
     {
@@ -7139,7 +7071,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/receptionist-at-healthcare-company-4496437723"
     },
     {
@@ -7156,7 +7088,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/picu-consultant-%E2%80%94-ksa-at-sylvcare-for-healthcare-recruitment-4495900121"
     },
     {
@@ -7173,7 +7105,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-breast-imaging-riyadh-jeddah-saudi-arabia-at-sylvcare-for-healthcare-recruitment-4495900151"
     },
     {
@@ -7190,7 +7122,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/pharmacist-at-healthcare-company-4496438597"
     },
     {
@@ -7207,7 +7139,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-pediatric-ophthalmologist-strabismus-ksa-jeddah-at-sylvcare-for-healthcare-recruitment-4495901109"
     },
     {
@@ -7224,8 +7156,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/pediatric-anesthesia-consultant-at-sylvcare-for-healthcare-recruitment-4495692533"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/pediatric-anesthesia-consultant-at-sylvcare-for-healthcare-recruitment-4495682936"
     },
     {
       "id": "50b876a10bbb",
@@ -7241,7 +7173,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/talent-acquisition-specialist-at-saudi-german-health-4498741499"
     },
     {
@@ -7258,7 +7190,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/aesthetic-dermatologist-saudi-arabia-jeddah-at-sylvcare-for-healthcare-recruitment-4495690576"
     },
     {
@@ -7275,7 +7207,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-compliance-specialist-at-salehiya-healthcare-4496458138"
     },
     {
@@ -7292,7 +7224,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/plastic-surgery-consultant-jeddah-ksa-at-sylvcare-for-healthcare-recruitment-4495692486"
     },
     {
@@ -7309,7 +7241,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-nephrologist-at-u-s-renal-care-saudi-arabia-4494788970"
     },
     {
@@ -7326,7 +7258,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/health-informatics-specialist-at-meena-health-4501773767"
     },
     {
@@ -7343,7 +7275,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/supervisor-medical-imaging-technologist-at-wa-country-health-service-4498283746"
     },
     {
@@ -7360,7 +7292,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/coordinator-support-services-at-wa-country-health-service-4498109612"
     },
     {
@@ -7377,25 +7309,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/clinical-nurse-specialist-%E2%80%93-mental-health-older-adult-at-wa-country-health-service-4498287731"
-    },
-    {
-      "id": "750242c40897",
-      "src": "linkedin",
-      "t": "Site Civil Engineer",
-      "co": "BRC Industrial Saudia Co.",
-      "cy": "Dammam",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/site-civil-engineer-at-brc-industrial-saudia-co-4499596410"
     },
     {
       "id": "8f660cc35bf5",
@@ -7411,7 +7326,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/home-healthcare-manager-at-saudi-german-health-4490459104"
     },
     {
@@ -7428,7 +7343,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/receptionist-at-magrabi-health-4496358076"
     },
     {
@@ -7445,7 +7360,7 @@
       "sc": 0.55,
       "sm": "General Court of Audit (الديوان العام للمحاسبة). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/gca-sa/jobs/"
     },
     {
@@ -7462,7 +7377,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/specialist-fcc-investigations-at-standard-chartered-4495022497"
     },
     {
@@ -7479,7 +7394,7 @@
       "sc": 0.55,
       "sm": "Human Rights Commission (هيئة حقوق الإنسان). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/human-rights-commission-sa/jobs/"
     },
     {
@@ -7496,7 +7411,7 @@
       "sc": 0.55,
       "sm": "Ministry of Justice (وزارة العدل). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/moj-sa/jobs/"
     },
     {
@@ -7513,7 +7428,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/procurement-specialist-at-al-etihad-cooperative-insurance-co-4501770379"
     },
     {
@@ -7530,7 +7445,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/fraud-prevention-manager-at-alsagr-cooperative-insurance-co-4497611539"
     },
     {
@@ -7547,7 +7462,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/data-engineer-at-walaa-cooperative-insurance-co-4496436471"
     },
     {
@@ -7564,7 +7479,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/collections-officer-at-mutakamela-insurance-4497785937"
     },
     {
@@ -7581,7 +7496,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/sales-engineer-at-equipment-and-technical-services-co-etechs-hq-4496890632"
     },
     {
@@ -7598,7 +7513,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-sales-engineer-at-equipment-and-technical-services-co-etechs-hq-4497402390"
     },
     {
@@ -7615,7 +7530,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/presales-manager-at-equipment-and-technical-services-co-etechs-hq-4496882579"
     },
     {
@@ -7632,7 +7547,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/quality-control-engineer-at-equipment-and-technical-services-co-etechs-hq-4500904635"
     },
     {
@@ -7649,25 +7564,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/energy-management-expert-iso-50001-at-etqan-center-for-training-consulting-4497430038"
-    },
-    {
-      "id": "0b8c4eddef57",
-      "src": "linkedin",
-      "t": "AI Engineer | AI Lab",
-      "co": "Maharah Human Resources",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Technology & Product",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/ai-engineer-ai-lab-at-maharah-human-resources-4496755202"
     },
     {
       "id": "499c10edfc9d",
@@ -7683,8 +7581,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/we-are-hiring-11-career-opportunities-in-construction-infrastructure-at-sadim-almajd-for-contracting-%D8%B3%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%AC%D8%AF-%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-4489376770"
+    },
+    {
+      "id": "75317c13f35e",
+      "src": "linkedin",
+      "t": "Audit Supervisor",
+      "co": "Zakat, Tax and Customs Authority",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Finance & Investment",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/audit-supervisor-at-zakat-tax-and-customs-authority-4500324519"
     },
     {
       "id": "346d122b1edf",
@@ -7700,7 +7615,7 @@
       "sc": 0.55,
       "sm": "Ministry of Finance (وزارة المالية). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/mofksa/jobs/"
     },
     {
@@ -7717,7 +7632,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/field-service-rep-at-nalco-water-an-ecolab-company-4461770665"
     },
     {
@@ -7734,7 +7649,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/field-service-representative-at-nalco-water-an-ecolab-company-4458246032"
     },
     {
@@ -7751,7 +7666,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/account-executive-pt-at-nalco-water-an-ecolab-company-4456313915"
     },
     {
@@ -7768,7 +7683,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/field-service-representative-nwsu-at-nalco-water-an-ecolab-company-4464033856"
     },
     {
@@ -7785,76 +7700,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cost-accounting-manager-at-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-water-transmission-company-4491570169"
-    },
-    {
-      "id": "835451fa16ad",
-      "src": "linkedin",
-      "t": "Field Service Technician level 2",
-      "co": "Flowserve Corporation",
-      "cy": "Khobar",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/field-service-technician-level-2-at-flowserve-corporation-4492751797"
-    },
-    {
-      "id": "6812b4682461",
-      "src": "linkedin",
-      "t": "Mechanical Technician",
-      "co": "Alkhorayef Water & Power Technologies (AWPT)",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/mechanical-technician-at-alkhorayef-water-power-technologies-awpt-4499582072"
-    },
-    {
-      "id": "c3625db94048",
-      "src": "linkedin",
-      "t": "Customer Service Coordinator",
-      "co": "Alkhorayef Water & Power Technologies (AWPT)",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/customer-service-coordinator-at-alkhorayef-water-power-technologies-awpt-4498389243"
-    },
-    {
-      "id": "7fba81d3c3c6",
-      "src": "linkedin",
-      "t": "Instrumentation Technician",
-      "co": "Alkhorayef Water & Power Technologies (AWPT)",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/instrumentation-technician-at-alkhorayef-water-power-technologies-awpt-4496472543"
     },
     {
       "id": "277916fbbc95",
@@ -7870,7 +7717,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/sales-assistant-at-the-lubrizol-corporation-4469021031"
     },
     {
@@ -7887,14 +7734,14 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/operations-engineer-at-alkhorayef-water-power-technologies-awpt-4497957275"
     },
     {
-      "id": "81dcc7edafa4",
+      "id": "358f99de5734",
       "src": "linkedin",
-      "t": "Electrical Technician",
-      "co": "Alkhorayef Water & Power Technologies (AWPT)",
+      "t": "BCM & Supply chain Analyst",
+      "co": "شركة نقل المياه Water Transmission Company",
       "cy": "Riyadh",
       "ct": "SA",
       "ca": "Strategy & Consulting",
@@ -7904,42 +7751,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/electrical-technician-at-alkhorayef-water-power-technologies-awpt-4499580241"
-    },
-    {
-      "id": "5c2dfe9fb3c5",
-      "src": "linkedin",
-      "t": "Plant Operator",
-      "co": "Alkhorayef Water & Power Technologies (AWPT)",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/plant-operator-at-alkhorayef-water-power-technologies-awpt-4499574495"
-    },
-    {
-      "id": "73dab7c4017f",
-      "src": "linkedin",
-      "t": "Payroll Specialist",
-      "co": "Alkhorayef Water & Power Technologies (AWPT)",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Strategy & Consulting",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/payroll-specialist-at-alkhorayef-water-power-technologies-awpt-4495490560"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/bcm-supply-chain-analyst-at-%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-water-transmission-company-4500964424"
     },
     {
       "id": "e6e8256ac793",
@@ -7955,7 +7768,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/water-well-operator-at-alkhorayef-water-power-technologies-awpt-4499564836"
     },
     {
@@ -7972,7 +7785,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/train-captain-at-saudi-railway-company-4490899367"
     },
     {
@@ -7989,7 +7802,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/construction-manager-roads-bridges-at-saudi-pan-kingdom-company-sapac-4498706401"
     },
     {
@@ -8006,7 +7819,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/cyber-security-governance-risk-compliance-senior-manager-at-dammam-airports-%D9%85%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D9%85-4493012303"
     },
     {
@@ -8023,7 +7836,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/associate-media-riyadh-saudi-national-at-wpp-media-4487458922"
     },
     {
@@ -8040,7 +7853,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/manager-media-riyadh-at-wpp-media-4492386701"
     },
     {
@@ -8057,7 +7870,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/administrative-assistant-at-pulsemedianl-4500020142"
     },
     {
@@ -8074,25 +7887,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/data-entry-specialist-at-pulsemedianl-4500257618"
     },
     {
-      "id": "52a08accb042",
+      "id": "333d71de33f4",
       "src": "linkedin",
-      "t": "Media Sales Executive",
-      "co": "Trifid Media",
+      "t": "Junior Graphic Designer",
+      "co": "Wave Media",
       "cy": "Riyadh",
       "ct": "SA",
       "ca": "Strategy & Consulting",
       "tg": [],
       "sg": [],
-      "sn": "mid",
+      "sn": "junior",
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/media-sales-executive-at-trifid-media-4499109824"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/junior-graphic-designer-at-wave-media-4499957703"
     },
     {
       "id": "e28ecc731a8d",
@@ -8108,25 +7921,25 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/clinical-dietitian-at-u-s-renal-care-saudi-arabia-4495914989"
     },
     {
-      "id": "ca282b5b43f3",
+      "id": "9f1457038b7d",
       "src": "linkedin",
-      "t": "Corporate Counsel Manager",
-      "co": "Edwards Lifesciences",
+      "t": "Consultant, Family Medicine & Urgent Care",
+      "co": "King Faisal Specialist Hospital and Research Center",
       "cy": "Riyadh",
       "ct": "SA",
       "ca": "Strategy & Consulting",
       "tg": [],
       "sg": [],
-      "sn": "senior",
+      "sn": "mid",
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://sa.linkedin.com/jobs/view/corporate-counsel-manager-at-edwards-lifesciences-4488528005"
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/consultant-family-medicine-urgent-care-at-king-faisal-specialist-hospital-and-research-center-4492403467"
     },
     {
       "id": "5e9351b3e345",
@@ -8142,7 +7955,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/customer-service-representative-cigna-healthcare-at-cigna-healthcare-4495104339"
     },
     {
@@ -8159,7 +7972,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/sales-manager-cigna-healthcare-at-cigna-healthcare-4493435550"
     },
     {
@@ -8176,7 +7989,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/relationship-manager-at-mutakamela-insurance-4497785927"
     },
     {
@@ -8193,7 +8006,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/anti-fraud-specialist-at-mutakamela-insurance-4498482130"
     },
     {
@@ -8210,7 +8023,7 @@
       "sc": 0.55,
       "sm": "Council of Royal Reserves (مجلس المحميات الملكية). Check LinkedIn for current openings.",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://www.linkedin.com/company/rrc-sa/jobs/"
     },
     {
@@ -8227,7 +8040,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/registrar-icu-makkah-at-national-medical-care-4494523886"
     },
     {
@@ -8244,7 +8057,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-registrar-icu-makkah-at-national-medical-care-4494530584"
     },
     {
@@ -8261,7 +8074,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/senior-registrar-pediatric-emergency-at-national-medical-care-4481873911"
     },
     {
@@ -8278,7 +8091,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/sr-registrar-internal-medicine-makkah-at-national-medical-care-4494530560"
     },
     {
@@ -8295,7 +8108,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/consultant-pediatric-intensivist-picu-at-national-medical-care-4497945486"
     },
     {
@@ -8312,7 +8125,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hr-officer-%E2%80%93-hr-operations-at-national-medical-care-4492694134"
     },
     {
@@ -8329,7 +8142,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/qhse-manager-saudi-national-at-action-international-services-llc-4493899201"
     },
     {
@@ -8346,7 +8159,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hse-officer-saudi-national-at-vanderlande-4476803068"
     },
     {
@@ -8363,7 +8176,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/safety-officer-at-jal-international-co-ltd-4497772825"
     },
     {
@@ -8380,7 +8193,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/safety-coach-at-total-safety-emea-4493739174"
     },
     {
@@ -8397,25 +8210,8 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/hse-officer-fresh-graduate-saudi-national-at-vanderlande-4492163170"
-    },
-    {
-      "id": "c19c6582e1ae",
-      "src": "gov",
-      "t": "Open Roles at Higher Education Fund",
-      "co": "Higher Education Fund",
-      "cy": "Riyadh",
-      "ct": "SA",
-      "ca": "Finance & Investment",
-      "tg": [],
-      "sg": [],
-      "sn": "mid",
-      "sc": 0.55,
-      "sm": "Higher Education Fund (صندوق التعليم العالي الجامعي). Check LinkedIn for current openings.",
-      "st": "new",
-      "dt": "2026-12-13",
-      "u": "https://www.linkedin.com/company/hef-sa/jobs/"
     },
     {
       "id": "08fb2b878a97",
@@ -8431,7 +8227,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%AA%D9%88%D8%B8%D9%8A%D9%81-at-%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9-alwedad-charity-%40wcfksa-4499335545"
     },
     {
@@ -8448,7 +8244,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/application-engineer-iii-well-completions-at-weatherford-4497988990"
     },
     {
@@ -8465,7 +8261,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/human-resources-officer-at-first-gulf-medical-company-4496330655"
     },
     {
@@ -8482,7 +8278,7 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/laboratory-technician-at-national-medical-care-4494274507"
     },
     {
@@ -8499,8 +8295,212 @@
       "sc": 0.55,
       "sm": "",
       "st": "new",
-      "dt": "2026-12-13",
+      "dt": "2026-12-15",
       "u": "https://sa.linkedin.com/jobs/view/financial-analyst-at-national-medical-care-4492387370"
+    },
+    {
+      "id": "8de529344f93",
+      "src": "linkedin",
+      "t": "Approvals Manager",
+      "co": "National Medical Care",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/approvals-manager-at-national-medical-care-4497446075"
+    },
+    {
+      "id": "43af82f72bdc",
+      "src": "linkedin",
+      "t": "Patient service assistant",
+      "co": "National Medical Care",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/patient-service-assistant-at-national-medical-care-4494511755"
+    },
+    {
+      "id": "63f68cb0e413",
+      "src": "linkedin",
+      "t": "Project Coordinator (Tamheer Program - برنامج تمهير)",
+      "co": "National Medical Care",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Operations & Execution",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/project-coordinator-tamheer-program-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AA%D9%85%D9%87%D9%8A%D8%B1-at-national-medical-care-4496419872"
+    },
+    {
+      "id": "73e9b5d355ff",
+      "src": "linkedin",
+      "t": "Pharmacist",
+      "co": "National Medical Care",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/pharmacist-at-national-medical-care-4492337961"
+    },
+    {
+      "id": "266eadb67bd0",
+      "src": "linkedin",
+      "t": "Pharmacy Encoder",
+      "co": "National Medical Care",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/pharmacy-encoder-at-national-medical-care-4489758521"
+    },
+    {
+      "id": "514f358bf669",
+      "src": "linkedin",
+      "t": "Medical Approval Coordinator",
+      "co": "National Medical Care",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/medical-approval-coordinator-at-national-medical-care-4497439346"
+    },
+    {
+      "id": "08da82c65b32",
+      "src": "linkedin",
+      "t": "Anesthesia Technician",
+      "co": "National Medical Care",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/anesthesia-technician-at-national-medical-care-4492337857"
+    },
+    {
+      "id": "f42ff6e84c81",
+      "src": "linkedin",
+      "t": "Consultant",
+      "co": "RSA Security",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/consultant-at-rsa-security-4498665587"
+    },
+    {
+      "id": "53900ffe2ade",
+      "src": "linkedin",
+      "t": "Senior Business Excellence Specialist",
+      "co": "Red Sea Security",
+      "cy": "Tabuk",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/senior-business-excellence-specialist-at-red-sea-security-4498403406"
+    },
+    {
+      "id": "900796bbfd20",
+      "src": "gov",
+      "t": "Open Roles at Ministry of Tourism",
+      "co": "Ministry of Tourism",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "mid",
+      "sc": 0.55,
+      "sm": "Ministry of Tourism (وزارة السياحة). Check LinkedIn for current openings.",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://www.linkedin.com/company/ministry-of-tourism-ksa/jobs/"
+    },
+    {
+      "id": "a0440328aecc",
+      "src": "linkedin",
+      "t": "Senior Corporate Relationship Manager (MSME)",
+      "co": "Riyad Bank",
+      "cy": "Riyadh",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/senior-corporate-relationship-manager-msme-at-riyad-bank-4493894844"
+    },
+    {
+      "id": "f8c5131a970c",
+      "src": "linkedin",
+      "t": "Account Manager | FX",
+      "co": "MultiBank Group",
+      "cy": "Jeddah",
+      "ct": "SA",
+      "ca": "Strategy & Consulting",
+      "tg": [],
+      "sg": [],
+      "sn": "senior",
+      "sc": 0.55,
+      "sm": "",
+      "st": "new",
+      "dt": "2026-12-15",
+      "u": "https://sa.linkedin.com/jobs/view/account-manager-fx-at-multibank-group-4500239633"
     }
   ]
 }
